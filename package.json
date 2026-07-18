@@ -1,22 +1,24 @@
 {
-  "name": "peacock-tail",
-  "version": "0.1.0",
+  "name": "vulgarian",
+  "version": "0.2.0",
   "type": "module",
-  "description": "A log tail visualizer powered by Claude",
+  "description": "Incremental log analysis as validated JSONL with rotating model CLI enrichment",
   "bin": {
-    "peacock-tail": "./bin/peacock.js"
+    "vulgarian": "./bin/vulgarian.js"
   },
   "files": [
     "bin/",
     "src/"
   ],
-  "keywords": ["log", "tail", "visualizer", "claude", "ai"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["log", "tail", "visualizer", "jsonl", "claude", "codex", "grok", "ai"],
   "license": "MIT",
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
-    "marked": "^15.0.0",
-    "ws": "^8.18.0"
+    "chart.js": "^4.5.1"
   }
 }
