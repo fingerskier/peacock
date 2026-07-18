@@ -1,6 +1,6 @@
 {
   "name": "vulgarian",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Incremental log analysis as validated JSONL with rotating model CLI enrichment",
   "bin": {
@@ -13,7 +13,16 @@
   "scripts": {
     "test": "node --test"
   },
-  "keywords": ["log", "tail", "visualizer", "jsonl", "claude", "codex", "grok", "ai"],
+  "keywords": [
+    "log",
+    "tail",
+    "visualizer",
+    "jsonl",
+    "claude",
+    "codex",
+    "grok",
+    "ai"
+  ],
   "license": "MIT",
   "engines": {
     "node": ">=18"
